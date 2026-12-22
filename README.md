@@ -1,6 +1,7 @@
 # Merhaba, ben Tufan 👋
+**Python | Computer Vision, OCR, NLP & Data Analysis**
 
-Bilgisayarlı görü (Computer Vision), derin öğrenme ve veri bilimi alanlarında projeler geliştiriyorum. Gerçek zamanlı nesne tespiti, görüntü sınıflandırma ve öneri sistemleri üzerine çalışıp bu modelleri Streamlit gibi araçlarla etkileşimli web uygulamalarına dönüştürüyorum.
+Bilgisayarlı görü (Computer Vision), optik karakter tanıma (OCR), doğal dil işleme (NLP) ve veri analizi alanlarında projeler geliştiriyorum. Gerçek zamanlı nesne tespiti, görüntü sınıflandırma ve öneri sistemleri üzerine çalışıp bu modelleri Streamlit gibi araçlarla etkileşimli web uygulamalarına dönüştürüyorum.
 
 ---
 
@@ -27,10 +28,12 @@ Bilgisayarlı görü (Computer Vision), derin öğrenme ve veri bilimi alanları
 
 <p align="left">
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" alt="OpenCV" />
   <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorFlow" />
   <img src="https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white" alt="Keras" />
   <img src="https://img.shields.io/badge/YOLOv8-00FFFF?style=for-the-badge&logo=yolo&logoColor=black" alt="YOLOv8" />
   <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit" />
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
   <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter" />
 </p>
 
