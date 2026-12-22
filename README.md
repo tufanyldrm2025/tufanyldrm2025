@@ -34,10 +34,10 @@ Merhaba, ben **A. Tufan Yıldırım**. Python, yapay zekâ, bilgisayarlı görü
 ### Teknolojiler ve araçlar
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,javascript,html,css,postgres,mysql,tensorflow,opencv,sklearn,pytorch,git,github,docker,vscode" alt="Technology icons" />
+  <img src="https://skillicons.dev/icons?i=python,javascript,html,css,tensorflow,keras,opencv,sklearn,streamlit,postgres,spark,kafka" alt="Technologies used in my projects: Python, JavaScript, HTML, CSS, TensorFlow, Keras, OpenCV, scikit-learn, Streamlit, PostgreSQL, Apache Spark and Apache Kafka" />
 </p>
 
-**Diğer araçlar:** Keras, YOLO, ResNet50, Pandas, Streamlit, Jupyter Notebook, DuckDB, Apache Spark, Apache Kafka.
+**Diğer proje araçları:** YOLOv8, ResNet50, DuckDB, Apache Iceberg, Apache Airflow, dbt ve tarayıcı Web Speech API.
 
 ### GitHub istatistikleri
 
