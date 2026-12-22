@@ -95,6 +95,8 @@ The profile statistics, language breakdown, and contribution summary above provi
 ## Contact
 
 - GitHub: [@tufanyldrm2025](https://github.com/tufanyldrm2025)
+- Streamlit: [@tufanyldrm2025](https://share.streamlit.io/user/tufanyldrm2025)
+- Hugging Face: [@tufanyldrm1989](https://huggingface.co/tufanyldrm1989)
 
 <p align="center">
   <i>Öğrenmeye, üretmeye ve geliştirmeye devam ediyorum. | Always learning, building, and improving.</i>
