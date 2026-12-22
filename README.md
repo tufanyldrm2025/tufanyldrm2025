@@ -31,6 +31,14 @@ Merhaba, ben **A. Tufan Yıldırım**. Python, yapay zekâ, bilgisayarlı görü
   <a href="https://github.com/tufanyldrm2025/with-Ocr-techc-creating-excel-dataset-"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=tufanyldrm2025&repo=with-Ocr-techc-creating-excel-dataset-&theme=tokyonight&hide_border=true" alt="OCR ile fiş verisini Excel'e aktarma" /></a>
 </p>
 
+**Proje açıklamaları**
+- **Görüntü sınıflandırma:** Evrişimli sinir ağı ve önceden eğitilmiş modellerle görüntü sınıflandırma uygulamaları.
+- **Moda öneri sistemi:** ResNet50 ile görsel özellik çıkarımı ve scikit-learn NearestNeighbors ile benzer ürün arama. [Eğitilmiş model](https://huggingface.co/tufanyldrm1989/fashion-recommender-model).
+- **Gerçek zamanlı logo tespiti:** YOLOv8 ile video ve kamera akışında logo tespiti; Tkinter arayüzünde sınıf, güven skoru ve konum gösterimi.
+- **İstanbul mobilite veri platformu:** Tech Istanbul Data Engineering Bootcamp laboratuvarı ve bitirme projesi başlangıç iskeleti. PostgreSQL, DuckDB, Apache Iceberg, Spark ve Kafka gibi araçları kapsar.
+- **Türkçe sesli bankacılık asistanı:** Tarayıcı Web Speech API ve anahtar kelime tabanlı niyet eşleştirmesi kullanan prototip. Gerçek banka sistemlerine bağlı değildir.
+- **Belge işleme:** Tesseract OCR ile fiş ve fatura belgelerinden alanları çıkarıp Excel tablosuna aktaran Python iş akışı.
+
 ### Teknolojiler ve araçlar
 
 <p align="center">
@@ -61,7 +69,14 @@ Hi, I'm **A. Tufan Yıldırım**. I build practical projects in Python, artifici
 
 ### Featured projects
 
-The six project cards above highlight selected work in image classification, visual recommendation, object detection, data engineering, voice interfaces, and document processing. Visit each repository for its implementation details and source code.
+The six project cards above highlight selected work. Their scope and implementation are summarized below.
+
+- **Image classification:** Image classification applications using convolutional neural networks and pre-trained models.
+- **Fashion recommender:** Visual feature extraction with ResNet50 and similar-item retrieval using scikit-learn NearestNeighbors. [Trained model](https://huggingface.co/tufanyldrm1989/fashion-recommender-model).
+- **Real-time logo detection:** YOLOv8-based logo detection in video and webcam streams, with class, confidence score, and location displayed in a Tkinter interface.
+- **Istanbul mobility data platform:** A Tech Istanbul Data Engineering Bootcamp lab and capstone starter scaffold covering tools such as PostgreSQL, DuckDB, Apache Iceberg, Spark, and Kafka.
+- **Turkish voice banking assistant:** A browser-based prototype using the Web Speech API and keyword-based intent matching. It is not connected to real banking systems.
+- **Document processing:** A Python workflow that extracts fields from receipts and invoices with Tesseract OCR and writes them to Excel.
 
 ### Technologies & tools
 
