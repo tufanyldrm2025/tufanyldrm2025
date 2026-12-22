@@ -1,11 +1,16 @@
-# Merhaba, ben Tufan | Hello, I'm Tufan
-
+<!-- Animated profile heading -->
 <p align="center">
-  <strong>Python Developer | Artificial Intelligence | Computer Vision | Data</strong>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=25&pause=1000&color=70A5FD&center=true&vCenter=true&width=750&lines=Hi%2C+I'm+A.+Tufan+Y%C4%B1ld%C4%B1r%C4%B1m;Python+Developer;Computer+Vision+%7C+AI+%7C+Data+Engineering" alt="Typing introduction" />
 </p>
 
 <p align="center">
   <a href="#turkce">Türkçe</a> · <a href="#english">English</a>
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=tufanyldrm2025&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
+  <img src="https://img.shields.io/github/followers/tufanyldrm2025?label=Followers&style=flat" alt="GitHub followers" />
+  <img src="https://img.shields.io/github/stars/tufanyldrm2025?affiliations=OWNER%2CCOLLABORATOR&style=flat&label=Stars" alt="GitHub stars" />
 </p>
 
 ---
@@ -13,63 +18,66 @@
 <a id="turkce"></a>
 ## Türkçe
 
-Bilgisayarlı görü, görüntü işleme, doğal dil işleme ve veri mühendisliği alanlarında uygulamalar geliştiriyorum. Yapay zekâ modellerini ve veri çalışmalarını kullanılabilir uygulamalara dönüştürmeye odaklanıyorum.
+Merhaba, ben **A. Tufan Yıldırım**. Python, yapay zekâ, bilgisayarlı görü ve veri mühendisliği alanlarında projeler geliştiriyorum. Makine öğrenmesi modellerini ve veri iş akışlarını kullanılabilir uygulamalara dönüştürmeye odaklanıyorum.
 
 ### Öne çıkan projeler
 
-| Proje | Açıklama | Teknolojiler |
-|---|---|---|
-| [8 Streamlit Image Classification Apps](https://github.com/tufanyldrm2025/8-Streamlit-image-classification-apps-4-CNN-4-Transfer-Learning-) | Dört evrişimli sinir ağı ve dört aktarım öğrenimi yaklaşımıyla hazırlanmış sekiz görüntü sınıflandırma uygulaması. | Python, TensorFlow, Keras, Streamlit |
-| [Fashion Recommender](https://github.com/tufanyldrm2025/fashion-recommender) | Ürün görsellerini karşılaştırarak benzer moda ürünleri öneren uygulama. | Python, ResNet50, scikit-learn, Streamlit |
-| [Real-time Logo Detector](https://github.com/tufanyldrm2025/realtime-logo-detector-yolo) | Video ve kamera akışlarında marka logosu tespiti yapan masaüstü uygulaması. | Python, YOLOv8, OpenCV, Tkinter |
-| [Turkish Voice Banking Assistant](https://github.com/tufanyldrm2025/Developing-a-Turkish-voice-banking-application) | Türkçe bankacılık komutlarını tanıyan sesli asistan prototipi. | HTML, JavaScript, Web Speech API |
-| [CNN Image Classification](https://github.com/tufanyldrm2025/cnn-image-classification) | Evrişimli sinir ağlarıyla görüntü sınıflandırma çalışmaları. | Python, Jupyter Notebook |
-| [İstanbul Mobilite Veri Platformu](https://github.com/tufanyldrm2025/istanbul-mobilite-veri-platformu) | İstanbul toplu ulaşım ve trafik verileriyle uçtan uca veri platformu laboratuvarı. | Python, PostgreSQL, DuckDB, Spark, Kafka |
+<p align="center">
+  <a href="https://github.com/tufanyldrm2025/8-Streamlit-image-classification-apps-4-CNN-4-Transfer-Learning-"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=tufanyldrm2025&repo=8-Streamlit-image-classification-apps-4-CNN-4-Transfer-Learning-&theme=tokyonight&hide_border=true" alt="8 Streamlit Image Classification Apps" /></a>
+  <a href="https://github.com/tufanyldrm2025/fashion-recommender"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=tufanyldrm2025&repo=fashion-recommender&theme=tokyonight&hide_border=true" alt="Fashion Recommender" /></a>
+  <a href="https://github.com/tufanyldrm2025/realtime-logo-detector-yolo"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=tufanyldrm2025&repo=realtime-logo-detector-yolo&theme=tokyonight&hide_border=true" alt="Real-time Logo Detector" /></a>
+  <a href="https://github.com/tufanyldrm2025/Developing-a-Turkish-voice-banking-application"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=tufanyldrm2025&repo=Developing-a-Turkish-voice-banking-application&theme=tokyonight&hide_border=true" alt="Turkish Voice Banking Assistant" /></a>
+  <a href="https://github.com/tufanyldrm2025/cnn-image-classification"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=tufanyldrm2025&repo=cnn-image-classification&theme=tokyonight&hide_border=true" alt="CNN Image Classification" /></a>
+  <a href="https://github.com/tufanyldrm2025/istanbul-mobilite-veri-platformu"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=tufanyldrm2025&repo=istanbul-mobilite-veri-platformu&theme=tokyonight&hide_border=true" alt="Istanbul Mobility Data Platform" /></a>
+</p>
 
-### Teknolojiler
+### Teknolojiler ve araçlar
 
-- **Programlama:** Python, JavaScript, SQL
-- **Yapay zekâ ve görüntü işleme:** TensorFlow, Keras, OpenCV, YOLO, ResNet50
-- **Veri ve uygulama geliştirme:** Pandas, scikit-learn, Streamlit, Jupyter Notebook
-- **Veri platformları:** PostgreSQL, DuckDB, Apache Spark, Apache Kafka
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,javascript,html,css,postgres,mysql,tensorflow,opencv,sklearn,pytorch,git,github,docker,vscode" alt="Technology icons" />
+</p>
+
+**Diğer araçlar:** Keras, YOLO, ResNet50, Pandas, Streamlit, Jupyter Notebook, DuckDB, Apache Spark, Apache Kafka.
+
+### GitHub istatistikleri
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=tufanyldrm2025&show_icons=true&rank_icon=github&hide_border=true&theme=tokyonight" alt="GitHub istatistikleri" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tufanyldrm2025&layout=compact&hide_border=true&theme=tokyonight" alt="En çok kullanılan diller" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=tufanyldrm2025&theme=tokyonight&hide_border=true" alt="GitHub katkı serisi" />
+</p>
+
+### Katkı grafiği
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/tufanyldrm2025/tufanyldrm2025/output/github-contribution-grid-snake-dark.svg" alt="GitHub katkı yılanı animasyonu" />
+</p>
 
 ---
 
 <a id="english"></a>
 ## English
 
-I develop applications in computer vision, image processing, natural language processing, and data engineering. I focus on turning machine learning models and data workflows into practical applications.
+Hi, I'm **A. Tufan Yıldırım**. I build projects in Python, artificial intelligence, computer vision, and data engineering. I focus on turning machine learning models and data workflows into practical applications.
 
-### Featured Projects
+### Featured projects
 
-| Project | Description | Technologies |
-|---|---|---|
-| [8 Streamlit Image Classification Apps](https://github.com/tufanyldrm2025/8-Streamlit-image-classification-apps-4-CNN-4-Transfer-Learning-) | Eight interactive image classification apps built with four convolutional neural network models and four transfer learning models. | Python, TensorFlow, Keras, Streamlit |
-| [Fashion Recommender](https://github.com/tufanyldrm2025/fashion-recommender) | An image-based fashion recommendation app that finds visually similar products. | Python, ResNet50, scikit-learn, Streamlit |
-| [Real-time Logo Detector](https://github.com/tufanyldrm2025/realtime-logo-detector-yolo) | A desktop application for detecting brand logos in video and webcam streams. | Python, YOLOv8, OpenCV, Tkinter |
-| [Turkish Voice Banking Assistant](https://github.com/tufanyldrm2025/Developing-a-Turkish-voice-banking-application) | A voice assistant prototype that recognizes Turkish banking commands. | HTML, JavaScript, Web Speech API |
-| [CNN Image Classification](https://github.com/tufanyldrm2025/cnn-image-classification) | Image classification experiments using convolutional neural networks. | Python, Jupyter Notebook |
-| [Istanbul Mobility Data Platform](https://github.com/tufanyldrm2025/istanbul-mobilite-veri-platformu) | An end-to-end data platform lab built around Istanbul public transport and traffic data. | Python, PostgreSQL, DuckDB, Spark, Kafka |
+The project cards above link to six selected repositories. Their descriptions and source code are available in each repository.
 
-### Technologies & Tools
+### Technologies & tools
 
 - **Programming:** Python, JavaScript, SQL
-- **AI & Computer Vision:** TensorFlow, Keras, OpenCV, YOLO, ResNet50
-- **Data & Application Development:** Pandas, scikit-learn, Streamlit, Jupyter Notebook
+- **AI & Computer Vision:** TensorFlow, Keras, OpenCV, YOLO, ResNet50, scikit-learn
+- **Data & Apps:** Pandas, Streamlit, Jupyter Notebook
 - **Data Platforms:** PostgreSQL, DuckDB, Apache Spark, Apache Kafka
+- **Development Tools:** Git, GitHub, Docker, Visual Studio Code
 
----
+### GitHub statistics
 
-## GitHub Statistics
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=tufanyldrm2025&show_icons=true&hide_border=true&theme=tokyonight" alt="GitHub statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tufanyldrm2025&layout=compact&hide_border=true&theme=tokyonight" alt="Top languages" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=tufanyldrm2025&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
-</p>
+The statistics, language breakdown, contribution streak, and contribution animation above are shared across both language sections.
 
 ---
 
