@@ -50,10 +50,10 @@ Merhaba, ben **A. Tufan Yıldırım**. Python, yapay zekâ, bilgisayarlı görü
   <img src="https://streak-stats.demolab.com?user=tufanyldrm2025&theme=tokyonight&hide_border=true" alt="GitHub katkı serisi" />
 </p>
 
-### Katkı grafiği
+### Katkı geçmişi
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/tufanyldrm2025/tufanyldrm2025/output/github-contribution-grid-snake-dark.svg" alt="GitHub katkı yılanı animasyonu" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=tufanyldrm2025&theme=tokyonight" alt="GitHub contribution and activity summary" />
 </p>
 
 ---
